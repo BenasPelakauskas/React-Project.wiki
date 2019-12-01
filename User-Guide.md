@@ -20,6 +20,7 @@ The "home" component is the basic introduction.
 *Error*
 However, I have experienced difficulty in the "stock" component.
 Error reading: "TypeError: Cannot read property 'map' of undefined".
+Through troubleshooting, I learned it only occurs when the server is running.
 
 This has impacted several components.
 
