@@ -17,14 +17,14 @@ Stock can be viewed in the "view" component.
 There is basic information about the app in the "about" component.
 The "home" component is the basic introduction.
 
-*Error*
+### _Error_
 However, I have experienced difficulty in the "stock" component.
 Error reading: "TypeError: Cannot read property 'map' of undefined".
 Through troubleshooting, I learned it only occurs when the server is running.
 
 This has impacted several components.
 
-However, I can confirm that the database connects successfully to the app.
+### However, I can confirm that the database connects successfully to the app.
 In the "addStock" component, data can be successfully sent to the database
 which can be viewed in the array under "collections".
 
